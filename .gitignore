@@ -1,0 +1,23 @@
+# Python Cache
+__pycache__/
+*.pyc
+
+# LaTeX Compilation files (Auxiliary)
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# LaTeX compiled reports and sources
+*.pdf
+relazione.pdf
+relazione.tex
+
+# LaTeX assets and generated report figures
+immagini_relazione/
+benchmark_dct.png
+make_plot.py
+generate_report_assets.py
